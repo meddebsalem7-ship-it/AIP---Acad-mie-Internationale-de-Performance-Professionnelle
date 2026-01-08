@@ -1,0 +1,7 @@
+{
+  "name": "AIP - Académie Internationale de Performance Professionnelle",
+  "description": "Une plateforme moderne et interactive pour l'Académie Internationale de Performance Professionnelle (AIP) à Sfax, offrant des formations d'excellence et un conseiller d'orientation IA.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
